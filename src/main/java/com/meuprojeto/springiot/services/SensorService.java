@@ -19,7 +19,7 @@ public class SensorService {
         return sensorRepository.findAll();
     }
 
-    public SensorModel cerateSensor(SensorModel sensorModel){
+    public SensorModel createSensor(SensorModel sensorModel){
         return sensorRepository.save(sensorModel);
 
     }

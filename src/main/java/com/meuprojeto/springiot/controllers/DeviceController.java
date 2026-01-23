@@ -27,6 +27,6 @@ public class DeviceController {
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public DeviceModel create(@RequestBody DeviceModel deviceModel){
-        return deviceService.cerateDevice(deviceModel);
+        return deviceService.createDevice(deviceModel);
     }
 }

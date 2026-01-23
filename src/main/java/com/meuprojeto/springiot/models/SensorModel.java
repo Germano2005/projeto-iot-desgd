@@ -15,10 +15,8 @@ public class SensorModel {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
 
-    @Column(name = "name", nullable = false)
     private String name;
 
-    @Column(name = "typeSensor", nullable = false)
     @JsonProperty("type_sensor")
     private String typeSensor;
 }

@@ -27,6 +27,6 @@ public class SensorController {
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public SensorModel create(@RequestBody SensorModel sensorModel){
-        return sensorService.cerateSensor(sensorModel);
+        return sensorService.createSensor(sensorModel);
     }
 }

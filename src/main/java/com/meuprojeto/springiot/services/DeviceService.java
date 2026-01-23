@@ -20,7 +20,7 @@ public class DeviceService {
         return deviceRepository.findAll();
     }
 
-    public DeviceModel cerateDevice(DeviceModel deviceModel){
+    public DeviceModel createDevice(DeviceModel deviceModel){
         return deviceRepository.save(deviceModel);
 
     }
